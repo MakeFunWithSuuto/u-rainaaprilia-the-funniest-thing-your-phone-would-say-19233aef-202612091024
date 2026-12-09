@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "Storage full. You kept 14,000 sunsets, 3 photos of your kids, and a 4-minute video of your thumb. I'm not judging. I'm just full."
+LINE = "I'm at 2%. You've opened the fridge, me, the fridge, me. Neither of us has anything new."
 
 
 def main() -> None:
